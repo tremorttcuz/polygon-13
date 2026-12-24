@@ -13,6 +13,7 @@
 ![SDL3](https://img.shields.io/badge/SDL-3-173B6C)
 ![OpenGL ES 3](https://img.shields.io/badge/OpenGL_ES-3-5586A4?logo=opengl&logoColor=white)
 ![18+](https://img.shields.io/badge/18%2B-кровь_и_насилие-B3261E)
+[![Лицензия](https://img.shields.io/badge/Лицензия-все_права_защищены-555555)](LICENSE.md)
 
 <img src="img/lobby.jpg" width="100%" alt="Лобби: надпись «13» на кирпичной стене и пять манекенов">
 
@@ -83,3 +84,9 @@
 - **Звуки:** The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, independent.nu — CC0.
 - **Шрифт:** Fira Sans, SIL Open Font License.
 - **Библиотека:** [SDL3](https://github.com/libsdl-org/SDL), лицензия zlib.
+
+## Лицензия
+
+© 2026 trem0r. **Все права защищены, это не open source.**
+
+Играть, снимать видео и делиться ссылкой можно свободно. Продавать, перезаливать, изменять и разбирать игру без разрешения нельзя. На чужие материалы из списка выше действуют их собственные лицензии. Полный текст: [LICENSE.md](LICENSE.md).
