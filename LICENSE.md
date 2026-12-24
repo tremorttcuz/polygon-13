@@ -26,6 +26,7 @@
 |---|---|---|
 | Скелет и органы, упрощены и подогнаны под манекен | BodyParts3D, © The Database Center for Life Science | [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en); изменённые модели скелета и органов доступны на тех же условиях |
 | Звуки | The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, independent.nu | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Голоса реплик и взрыв | Созданы в [ElevenLabs](https://elevenlabs.io) на бесплатном тарифе | Только некоммерческое использование, с указанием источника |
 | Шрифт Fira Sans | Mozilla Foundation, Telefonica S.A. и авторы шрифта | [SIL Open Font License 1.1](https://openfontlicense.org) |
 | Библиотека SDL3 | Sam Lantinga и участники проекта | [zlib](https://github.com/libsdl-org/SDL/blob/main/LICENSE.txt) |
 
