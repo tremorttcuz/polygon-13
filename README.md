@@ -6,8 +6,8 @@
 
 **Песочница с физикой тел: бетонный зал, живые манекены, враги, которые видят и слышат, и одиннадцать способов дать сдачи**
 
-[![Скачать APK](https://img.shields.io/badge/Android-APK,_23_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
-[![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_42_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
+[![Скачать APK](https://img.shields.io/badge/Android-APK,_34_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
+[![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_55_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
 [![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_56_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3DDC84?logo=android&logoColor=white)
@@ -37,10 +37,30 @@
 - **Тир на время.** 45 секунд, красные мишени сбивать, синие не трогать.
 - **Перевязка.** Раненого можно спасти, если успеть.
 - **Урон от падения.** С метра почти всегда обойдётся, с трёх почти наверняка перелом. Важно и чем приземлился.
-- **Семь карт.** Зал, полигон со станками, склад, башни до 7 метров, лабиринт, ночь и арена на закате.
+- **Живой город.** Шестнадцать кварталов, машины, магазины с продавцами, прохожие на лавочках. Можно сесть за руль, закурить и снести фонарь.
+- **Десять карт.** Город, стройка, лес, зал, полигон со станками, склад, башни до 7 метров, лабиринт, ночь и арена на закате.
 - **Кровь.** Впитывается в одежду, стекает, собирается в лужи и густеет.
 - **Рентген и замедление.** Видно кости и органы, а время можно растянуть.
 - **Наряды.** Обычная одежда, неформалка и фурсьюты.
+
+<table>
+<tr>
+<td width="50%"><img src="img/cars.jpg" alt="Машины на улице города"></td>
+<td width="50%"><img src="img/cigarette.jpg" alt="Прикуривает сигарету зажигалкой"></td>
+</tr>
+<tr>
+<td><img src="img/cafe.jpg" alt="Кафе: продавец и покупатель"></td>
+<td><img src="img/bench.jpg" alt="Прохожие на лавочке в парке"></td>
+</tr>
+<tr>
+<td><img src="img/wreck.jpg" alt="Снесённый фонарь и светофор"></td>
+<td><img src="img/city.jpg" alt="Город сверху"></td>
+</tr>
+<tr>
+<td><img src="img/uaz.jpg" alt="Фургон на перекрёстке"></td>
+<td><img src="img/gunshop.jpg" alt="Оружейный магазин"></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -86,7 +106,7 @@
 Нужны **Android 7 или новее** и OpenGL ES 3. Подходят 64- и 32-битные телефоны.
 
 > [!NOTE]
-> Версия для Android пока прежняя, 2.6: врагов, ножа, инвентаря и новых карт в ней ещё нет.
+> Версия 2.8 для Android ещё мало проверена на телефонах. Если что-то не так, напиши в [Issues](../../issues) модель телефона.
 >
 > На телефонах сам включается облегчённый режим. Если всё равно тормозит, выбери в настройках качество «Низкое». Если что-то сломалось, напиши в [Issues](../../issues) модель телефона и что ты делал.
 
@@ -98,13 +118,9 @@
 Нужны Windows 10 или 11 (64 бита) и свежий драйвер видеокарты.
 
 > [!NOTE]
-> Версия для Windows — 2.8: большой город, машины, магазины, сигареты.
->
 > Сборка для Windows проверена мало. Не запускается — напиши в [Issues](../../issues), какая видеокарта и что написано в окне.
 
 ## Запуск на Linux
-
-> Версия для Linux пока 2.7.
 
 1. Скачай и распакуй [Polygon13-linux-x86_64.tar.gz](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz).
 2. Запусти `./start.sh`.
