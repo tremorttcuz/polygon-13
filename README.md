@@ -8,7 +8,7 @@
 
 [![Скачать APK](https://img.shields.io/badge/Android-APK,_23_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
 [![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_42_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
-[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_42_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
+[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_56_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3DDC84?logo=android&logoColor=white)
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
@@ -98,11 +98,13 @@
 Нужны Windows 10 или 11 (64 бита) и свежий драйвер видеокарты.
 
 > [!NOTE]
-> В версии 2.6 игра не запускалась с ошибкой «Нет или испорчен шрифт», если в пути к папке были русские буквы. В 2.7 исправлено, скачай её заново.
+> Версия для Windows — 2.8: большой город, машины, магазины, сигареты.
 >
 > Сборка для Windows проверена мало. Не запускается — напиши в [Issues](../../issues), какая видеокарта и что написано в окне.
 
 ## Запуск на Linux
+
+> Версия для Linux пока 2.7.
 
 1. Скачай и распакуй [Polygon13-linux-x86_64.tar.gz](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz).
 2. Запусти `./start.sh`.

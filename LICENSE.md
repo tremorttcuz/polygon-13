@@ -25,8 +25,15 @@
 | Материал | Автор | Лицензия |
 |---|---|---|
 | Скелет и органы, упрощены и подогнаны под манекен | BodyParts3D, © The Database Center for Life Science | [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en); изменённые модели скелета и органов доступны на тех же условиях |
-| Звуки | The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, independent.nu | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
-| Голоса реплик и взрыв | Созданы в [ElevenLabs](https://elevenlabs.io) на бесплатном тарифе | Только некоммерческое использование, с указанием источника |
+| Звуки | The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, BMacZero, AntumDeluge, TinyWorlds, independent.nu | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Голоса реплик | Созданы в [ElevenLabs](https://elevenlabs.io) на бесплатном тарифе | Только некоммерческое использование, с указанием источника |
+| Визг шин, изменены громкость и длина | Tom Haigh (audible-edge), [OpenGameArt](https://opengameart.org/content/car-tire-squeal-skid-loop) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
+| Седан и такси; фургон УАЗ-452 | Creomoto; Mehozavr, OpenGameArt | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Чёрный седан «SHC MC Free Promotion Car», изменён | [denniswoo1993](https://sketchfab.com/models/cfaabdec76a74b68a48ba5657b6d9aee) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) |
+| Хэтчбек «German 70s hatchback lowpoly», изменён | [artie31](https://opengameart.org/content/german-70s-hatchback-lowpoly) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) |
+| Маслкар «Muscle Car 3D Model», изменён | [BrightRetro](https://opengameart.org/content/muscle-car-3d-model) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
+| Мебель, товары, отделка, пачка и зажигалка | [Poly Haven](https://polyhaven.com) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Чтение JPEG stb_image | Sean Barrett | Общественное достояние |
 | Шрифт Fira Sans | Mozilla Foundation, Telefonica S.A. и авторы шрифта | [SIL Open Font License 1.1](https://openfontlicense.org) |
 | Библиотека SDL3 | Sam Lantinga и участники проекта | [zlib](https://github.com/libsdl-org/SDL/blob/main/LICENSE.txt) |
 
