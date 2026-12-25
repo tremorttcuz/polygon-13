@@ -38,7 +38,10 @@
 | Маслкар «Muscle Car 3D Model», изменён | [BrightRetro](https://opengameart.org/content/muscle-car-3d-model) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
 | Голубь «Mourning dove»: раскормлен, перекрашен, добавлены крылья | [Poly by Google](https://poly.pizza/m/1cF8DTp2sAi) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
 | Мебель, товары, отделка, фотосканы земли, досок и мешков, пачка и зажигалка | [Poly Haven](https://polyhaven.com) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
-| Чтение JPEG stb_image | Sean Barrett | Общественное достояние |
+| Голоса прохожих, созданы программой Piper | Голоса dmitri и denis | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Женский голос прохожих natasha, создан программой Piper | Записи SOVA TTS «Natasha» | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) |
+| Лай собак; ворчание | haeldb; qubodup, OpenGameArt | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Чтение JPEG stb_image и OGG stb_vorbis | Sean Barrett | Общественное достояние |
 | Шрифт Fira Sans | Mozilla Foundation, Telefonica S.A. и авторы шрифта | [SIL Open Font License 1.1](https://openfontlicense.org) |
 | Библиотека SDL3 | Sam Lantinga и участники проекта | [zlib](https://github.com/libsdl-org/SDL/blob/main/LICENSE.txt) |
 
