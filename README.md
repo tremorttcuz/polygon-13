@@ -4,11 +4,11 @@
 
 # Полигон 13
 
-**Песочница с физикой тел: живые манекены, враги, которые видят и слышат, настоящий город, война в окопах 1916 года и двенадцать видов оружия**
+**Песочница с физикой тел: живые манекены, враги, которые видят и слышат, большой город у моря, где можно работать, есть и сидеть в тюрьме, война в окопах 1916 года и двенадцать видов оружия**
 
 [![Скачать APK](https://img.shields.io/badge/Android-APK,_81_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
-[![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_107_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
-[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_108_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
+[![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_108_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
+[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_109_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3DDC84?logo=android&logoColor=white)
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
@@ -39,9 +39,13 @@
 - **Тир на время.** 45 секунд, красные мишени сбивать, синие не трогать.
 - **Перевязка.** Раненого можно спасти, если успеть.
 - **Урон от падения.** С метра почти всегда обойдётся, с трёх почти наверняка перелом. Важно и чем приземлился.
-- **Живой город.** Шестнадцать кварталов, машины, магазины с продавцами, прохожие на лавочках. Можно сесть за руль, закурить и снести фонарь.
+- **Большой город.** 400×340 метров: центр, деревня, рынок, промзона, больница, тюрьма, парк и набережная с колесом обозрения. Машины, магазины с продавцами, прохожие на лавочках.
+- **Режим «Жизнь».** 1500 рублей в кармане и никакого оружия. Работай курьером, грузчиком или таксистом, покупай еду, лекарства и патроны. За преступления сажают: можно отсидеть, внести залог или сбежать.
+- **Еда.** Десять продуктов, которые едят по кускам. Пельмени грызут замороженными, по одному за нажатие.
+- **Машины.** Вид из-за руля, руки на руле, двери, фары с лучами, пассажиры и путь на радаре. Стёкла трескаются и вылетают.
+- **Голуби.** Жирные и ленивые. Если догнать бегом, можно схватить и кинуть в прохожего.
 - **Двенадцать карт.** Война, 5-й микрорайон Актау по настоящему плану, город, стройка, лес, зал, полигон со станками, склад, башни до 7 метров, лабиринт, ночь и арена на закате.
-- **Полиция и ограбления.** Свидетели звонят, патруль приезжает, а магазин можно ограбить.
+- **Полиция и ограбления.** Свидетели звонят, экипаж приезжает не сразу, а магазин или банк можно ограбить. Побитый прохожий может полезть в драку.
 - **Полёт.** Двойной прыжок поднимает в воздух.
 - **Кровь.** Впитывается в одежду, ползёт по коже струйками, капает, течёт по склону и через край, собирается в лужи и густеет.
 - **Рентген и замедление.** Видно кости и органы, а время можно растянуть.
@@ -60,7 +64,7 @@
 
 <table>
 <tr>
-<td width="50%"><img src="img/cars.jpg" alt="Машины на улице города"></td>
+<td width="50%"><img src="img/salon.jpg" alt="Руки на руле, вид из салона"></td>
 <td width="50%"><img src="img/cigarette.jpg" alt="Прикуривает сигарету зажигалкой"></td>
 </tr>
 <tr>
@@ -68,11 +72,11 @@
 <td><img src="img/bench.jpg" alt="Прохожие на лавочке в парке"></td>
 </tr>
 <tr>
-<td><img src="img/wreck.jpg" alt="Снесённый фонарь и светофор"></td>
+<td><img src="img/pelmeni.jpg" alt="Пельмени из пачки по одному"></td>
 <td><img src="img/city.jpg" alt="Город сверху"></td>
 </tr>
 <tr>
-<td><img src="img/uaz.jpg" alt="Фургон на перекрёстке"></td>
+<td><img src="img/pigeon.jpg" alt="Голубь в руках"></td>
 <td><img src="img/gunshop.jpg" alt="Оружейный магазин"></td>
 </tr>
 </table>

@@ -25,7 +25,7 @@
 | Материал | Автор | Лицензия |
 |---|---|---|
 | Скелет и органы, упрощены и подогнаны под манекен | BodyParts3D, © The Database Center for Life Science | [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en); изменённые модели скелета и органов доступны на тех же условиях |
-| Звуки | The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, BMacZero, AntumDeluge, TinyWorlds, independent.nu | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Звуки | The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, BMacZero, AntumDeluge, TinyWorlds, independent.nu, OwlishMedia, Umplix, Tito, Michael van Ham | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
 | Голоса реплик | Созданы в [ElevenLabs](https://elevenlabs.io) на бесплатном тарифе | Только некоммерческое использование, с указанием источника |
 | Планы карт «Актау, 5 мкр» и «Война», упрощены и повёрнуты | © участники [OpenStreetMap](https://www.openstreetmap.org/copyright) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); извлечённые данные карт доступны на тех же условиях, запросить их можно в Issues |
 | Рельеф карты «Война», упрощён | [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (Mapzen, AWS): SRTM и GMTED2010 — Геологическая служба США; EU-DEM — создан с использованием данных Copernicus при финансировании Европейского союза | [Условия источников](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) |
@@ -36,6 +36,7 @@
 | Чёрный седан «SHC MC Free Promotion Car», изменён | [denniswoo1993](https://sketchfab.com/models/cfaabdec76a74b68a48ba5657b6d9aee) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) |
 | Хэтчбек «German 70s hatchback lowpoly», изменён | [artie31](https://opengameart.org/content/german-70s-hatchback-lowpoly) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) |
 | Маслкар «Muscle Car 3D Model», изменён | [BrightRetro](https://opengameart.org/content/muscle-car-3d-model) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
+| Голубь «Mourning dove»: раскормлен, перекрашен, добавлены крылья | [Poly by Google](https://poly.pizza/m/1cF8DTp2sAi) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
 | Мебель, товары, отделка, фотосканы земли, досок и мешков, пачка и зажигалка | [Poly Haven](https://polyhaven.com) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
 | Чтение JPEG stb_image | Sean Barrett | Общественное достояние |
 | Шрифт Fira Sans | Mozilla Foundation, Telefonica S.A. и авторы шрифта | [SIL Open Font License 1.1](https://openfontlicense.org) |
