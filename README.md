@@ -4,11 +4,11 @@
 
 # Полигон 13
 
-**Песочница с физикой тел: бетонный зал, живые манекены, враги, которые видят и слышат, и одиннадцать способов дать сдачи**
+**Песочница с физикой тел: живые манекены, враги, которые видят и слышат, настоящий город, война в окопах 1916 года и двенадцать видов оружия**
 
-[![Скачать APK](https://img.shields.io/badge/Android-APK,_34_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
-[![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_55_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
-[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_56_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
+[![Скачать APK](https://img.shields.io/badge/Android-APK,_81_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
+[![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_107_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
+[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_108_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3DDC84?logo=android&logoColor=white)
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
@@ -27,8 +27,10 @@
 ## Что внутри
 
 - **Тела со своей физикой.** Манекены ходят, бегают и держат равновесие, хватаются за раны, ползут и пытаются встать. У них есть пульс, давление и запас крови.
-- **Враги.** С кулаками, ножом, битой, пистолетом и автоматом. Видят только перед собой, слышат шаги и выстрелы, ищут тебя, зовут своих и прячутся за укрытия. Со спины их можно снять тихо.
-- **Одиннадцать предметов.** Рука, пистолет, револьвер, дробовик, автомат, граната, нож, бита, топор, лопата и гравипушка.
+- **Враги.** С кулаками, ножом, битой, пистолетом и автоматом. Видят только перед собой, слышат шаги и выстрелы, ищут тебя, зовут своих и прячутся за укрытия. Подкравшись со спины, можно перерезать горло.
+- **Война.** Сомма, 1916 год: настоящий рельеф и линии окопов, свои и немцы, артиллерия, мины, газ и противогаз. Винтовку и патроны нужно найти самому.
+- **Двенадцать предметов.** Рука, пистолет, револьвер, дробовик, автомат, винтовка, граната, нож, бита, топор, лопата и гравипушка.
+- **Раны слоями.** Кожа, жир, мышцы, кости и органы. Ожоги и осколки от взрыва, отпечатки биты и лопаты, связки.
 - **Меню спавна и инвентарь.** Люди, враги, оружие и предметы с картинками. На поясе шесть мест, остальное в сумке.
 - **Живые руки.** Пальцы сгибаются в суставах, держат оружие по его форме, берут магазин и патроны.
 - **Пинки.** В живот, по ногам, по лежащему или по ящику: всё улетает по законам физики.
@@ -38,10 +40,23 @@
 - **Перевязка.** Раненого можно спасти, если успеть.
 - **Урон от падения.** С метра почти всегда обойдётся, с трёх почти наверняка перелом. Важно и чем приземлился.
 - **Живой город.** Шестнадцать кварталов, машины, магазины с продавцами, прохожие на лавочках. Можно сесть за руль, закурить и снести фонарь.
-- **Десять карт.** Город, стройка, лес, зал, полигон со станками, склад, башни до 7 метров, лабиринт, ночь и арена на закате.
-- **Кровь.** Впитывается в одежду, стекает, собирается в лужи и густеет.
+- **Двенадцать карт.** Война, 5-й микрорайон Актау по настоящему плану, город, стройка, лес, зал, полигон со станками, склад, башни до 7 метров, лабиринт, ночь и арена на закате.
+- **Полиция и ограбления.** Свидетели звонят, патруль приезжает, а магазин можно ограбить.
+- **Полёт.** Двойной прыжок поднимает в воздух.
+- **Кровь.** Впитывается в одежду, ползёт по коже струйками, капает, течёт по склону и через край, собирается в лужи и густеет.
 - **Рентген и замедление.** Видно кости и органы, а время можно растянуть.
 - **Наряды.** Обычная одежда, неформалка и фурсьюты.
+
+<table>
+<tr>
+<td width="50%"><img src="img/war.jpg" alt="Атака из окопа на карте «Война»"></td>
+<td width="50%"><img src="img/trench.jpg" alt="Винтовка на бруствере"></td>
+</tr>
+<tr>
+<td><img src="img/site.jpg" alt="Стройка на закате, трое с автоматами"></td>
+<td><img src="img/arena.jpg" alt="Арена: трое бегут на игрока"></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -106,7 +121,7 @@
 Нужны **Android 7 или новее** и OpenGL ES 3. Подходят 64- и 32-битные телефоны.
 
 > [!NOTE]
-> Версия 2.8 для Android ещё мало проверена на телефонах. Если что-то не так, напиши в [Issues](../../issues) модель телефона.
+> Версия 3.0 для Android собрана, но на телефонах ещё не проверена. Кнопок для мин и противогаза на экране пока нет. Если что-то не так, напиши в [Issues](../../issues) модель телефона.
 >
 > На телефонах сам включается облегчённый режим. Если всё равно тормозит, выбери в настройках качество «Низкое». Если что-то сломалось, напиши в [Issues](../../issues) модель телефона и что ты делал.
 
@@ -154,7 +169,9 @@ WASD — ходьба, мышь — обзор и стрельба, колесо
 ## Чьи материалы использованы
 
 - **Скелет и органы:** BodyParts3D, © The Database Center for Life Science, [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Упрощены и подогнаны под манекен.
-- **Звуки:** The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, independent.nu — CC0.
+- **Карты Актау и Соммы:** © участники [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL. Рельеф: Terrain Tiles (Mapzen, AWS): SRTM и GMTED2010 Геологической службы США, EU-DEM с использованием данных Copernicus при поддержке Европейского союза.
+- **Звуки:** The Free Firearm Sound Library, OpenGameArt, Kenney, rubberduck, qubodup, independent.nu — CC0. Полицейская сирена: lezer, общественное достояние. Визг шин: Tom Haigh, плач: JeanMyna_VA — CC BY 3.0.
+- **Модели и текстуры:** Poly Haven — CC0. Машины: Creomoto и Mehozavr — CC0; denniswoo1993 и artie31 — CC BY 4.0; BrightRetro — CC BY 3.0. Подробно в [LICENSE.md](LICENSE.md).
 - **Голоса реплик и взрыв:** [elevenlabs.io](https://elevenlabs.io), только для некоммерческого использования.
 - **Шрифт:** Fira Sans, SIL Open Font License.
 - **Библиотека:** [SDL3](https://github.com/libsdl-org/SDL), лицензия zlib.
