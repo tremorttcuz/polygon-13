@@ -4,11 +4,11 @@
 
 # Полигон 13
 
-**Песочница с физикой тел: живые манекены, враги, которые видят и слышат, большой город у моря, где можно работать, есть и сидеть в тюрьме, война в окопах 1916 года тринадцать видов оружия и игра вдвоём по сети**
+**Песочница с физикой тел: живые манекены, враги, которые видят и слышат, большой город у моря, где можно работать, есть и сидеть в тюрьме, война в окопах 1916 года, тринадцать видов оружия и игра вдвоём по сети**
 
-[![Скачать APK](https://img.shields.io/badge/Android-APK,_148_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
+[![Скачать APK](https://img.shields.io/badge/Android-APK,_149_МБ-D9A21B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest/download/Polygon13.apk)
 [![Скачать для Linux](https://img.shields.io/badge/Linux-tar.gz,_173_МБ-D9A21B?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest/download/Polygon13-linux-x86_64.tar.gz)
-[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_178_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
+[![Скачать для Windows](https://img.shields.io/badge/Windows-zip,_179_МБ-D9A21B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDJoOXY5SDJ6TTEzIDJoOXY5aC05ek0yIDEzaDl2OUgyek0xMyAxM2g5djloLTl6Ii8+PC9zdmc+)](../../releases/latest/download/Polygon13-windows-x64.zip)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3DDC84?logo=android&logoColor=white)
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
@@ -27,9 +27,9 @@
 ## Что внутри
 
 - **Тела со своей физикой.** Манекены ходят, бегают и держат равновесие, хватаются за раны, ползут и пытаются встать. У них есть пульс, давление и запас крови.
-- **Враги.** С кулаками, ножом, битой, пистолетом и автоматом. Видят только перед собой, слышат шаги и выстрелы, ищут тебя, зовут своих и прячутся за укрытия. Подкравшись со спины, можно перерезать горло.
+- **Враги.** С кулаками, ножом, битой, пистолетом и автоматом. Видят только перед собой, слышат шаги и выстрелы, ищут тебя, зовут своих, обходят сбоку, уклоняются от прицела и сдаются. Подкравшись со спины, можно перерезать горло.
 - **Война.** Сомма, 1916 год: настоящий рельеф и линии окопов, свои и немцы, артиллерия, мины, газ и противогаз. Винтовку и патроны нужно найти самому.
-- **Бодикам.** Вид с нагрудной камеры или с плеча, где в кадре свой шлем. Картинка широкая и шумная, камера привыкает к свету, оружие ходит отдельно от взгляда. Клавиша F6.
+- **Бодикам.** Вид с нагрудной камеры или с плеча, где видно себя со спины. Руки держат оружие по-настоящему, отдача подбрасывает ствол, а не камеру. Клавиша F6, вид с плеча включается в настройках.
 - **Фонарь и лазер на оружии.** Левый Alt и 8, на телефоне кнопки «Свет» и «Лазер».
 - **Игра вдвоём.** Один создаёт игру, второй входит по адресу и коду. Общие кровь, раны, машины и вещи. Если вы в разных сетях, поможет Tailscale.
 - **Четырнадцать предметов.** Рука, пистолет, револьвер, дробовик, автомат, снайперская винтовка, граната, нож, мачете, бита, топор, лопата, гравипушка и сигареты.
@@ -121,12 +121,15 @@
 
 <table>
 <tr>
-<td width="50%"><img src="img/bodycam.jpg" alt="Бодикам у плеча: в кадре свой шлем и луч лазера"></td>
+<td width="50%"><img src="img/bodycam.jpg" alt="Бодикам у плеча: пистолет в двух руках"></td>
 <td width="50%"><img src="img/bodycam_sight.jpg" alt="Бодикам: прицел автомата"></td>
 </tr>
 <tr>
 <td><img src="img/bodycam_night.jpg" alt="Бодикам ночью: фонарь и лазер"></td>
-<td><img src="img/machete.jpg" alt="Мачете"></td>
+<td><img src="img/bodycam_shot.jpg" alt="Бодикам у плеча: выстрел из автомата"></td>
+</tr>
+<tr>
+<td colspan="2"><img src="img/machete.jpg" alt="Мачете"></td>
 </tr>
 </table>
 
@@ -139,7 +142,7 @@
 Нужны **Android 7 или новее** и OpenGL ES 3. Подходят 64- и 32-битные телефоны.
 
 > [!NOTE]
-> Версия 3.2 для Android собрана, но на телефонах ещё не проверена. Кнопок для мин и противогаза на экране пока нет. Если что-то не так, напиши в [Issues](../../issues) модель телефона.
+> Версия 3.3 для Android собрана, но на телефонах ещё не проверена. Кнопок для мин и противогаза на экране пока нет. Если что-то не так, напиши в [Issues](../../issues) модель телефона.
 >
 > На телефонах сам включается облегчённый режим. Если всё равно тормозит, выбери в настройках качество «Низкое». Если что-то сломалось, напиши в [Issues](../../issues) модель телефона и что ты делал.
 
