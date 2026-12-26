@@ -31,6 +31,7 @@
 | Рельеф карт «Актау» и «Война», упрощён | [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (Mapzen, AWS): SRTM и GMTED2010 — Геологическая служба США; EU-DEM — создан с использованием данных Copernicus при финансировании Европейского союза | [Условия источников](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) |
 | Плач «Crying female low tone Voice Over», изменены громкость и длина | JeanMyna_VA, [OpenGameArt](https://opengameart.org) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
 | Шаги по разным материалам, обрезаны, изменена громкость | congusbongus, [OpenGameArt](https://opengameart.org/content/footsteps-on-different-surfaces); по записям swuing и Eelke с Freesound | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
+| Чтение mp3 (minimp3) | lieff, [GitHub](https://github.com/lieff/minimp3) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
 | Полицейская сирена, обрезана | lezer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:American_police_siren_i.ogg) | Общественное достояние |
 | Визг шин, изменены громкость и длина | Tom Haigh (audible-edge), [OpenGameArt](https://opengameart.org/content/car-tire-squeal-skid-loop) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru) |
 | Седан, такси и полицейская машина; фургон УАЗ-452 | Creomoto; Mehozavr, OpenGameArt | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
