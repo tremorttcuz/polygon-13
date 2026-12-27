@@ -43,9 +43,21 @@
 | Голоса прохожих, созданы программой Piper | Голоса dmitri и denis | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
 | Женский голос прохожих natasha, создан программой Piper | Записи SOVA TTS «Natasha» | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) |
 | Лай собак; ворчание | haeldb; qubodup, OpenGameArt | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru) |
+| Движения ходьбы и бега: записи живых людей, пересчитаны под фигуру игры. The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. | [CMU Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu) | Свободное использование |
+| Растягивание кадра: алгоритм EASU из FidelityFX Super Resolution 1, переписан под OpenGL ES 3 | Copyright (c) 2021 Advanced Micro Devices, Inc. | [MIT](https://github.com/GPUOpen-Effects/FidelityFX-FSR/blob/master/license.txt), текст ниже |
 | Чтение JPEG stb_image и OGG stb_vorbis | Sean Barrett | Общественное достояние |
 | Шрифт Fira Sans | Mozilla Foundation, Telefonica S.A. и авторы шрифта | [SIL Open Font License 1.1](https://openfontlicense.org) |
 | Библиотека SDL3 | Sam Lantinga и участники проекта | [zlib](https://github.com/libsdl-org/SDL/blob/main/LICENSE.txt) |
+
+### Текст лицензии MIT для алгоритма EASU
+
+Copyright (c) 2021 Advanced Micro Devices, Inc. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## Без гарантий
 
